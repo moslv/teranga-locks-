@@ -1,0 +1,15 @@
+# Matériel de référence (inutile pour le site déployé)
+maquette de base/
+Doozee • Instagram.jpg
+palette de couleur.jpeg
+logo .jpeg
+
+# Config locale Claude Code
+.claude/
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
